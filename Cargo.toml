@@ -1,5 +1,5 @@
 [workspace]
 resolver="3"
 
-members = ["day_one"]
+members = ["day_one", "day_three", "day_two"]
 
